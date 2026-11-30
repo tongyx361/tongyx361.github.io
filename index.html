@@ -1,311 +1,277 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN"
-  "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
-<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en">
+<!DOCTYPE html>
+<html lang="en">
 <head>
-<meta name="generator" content="jemdoc, see http://jemdoc.jaboc.net/" />
-<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
-<link rel="stylesheet" href="jemdoc.css" type="text/css" />
-<title>Shawn/Yuxuan Tong (童雨轩)</title>
-<!-- MathJax -->
-<script src='https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/latest.js?config=TeX-MML-AM_CHTML' async>
-</script>
-<script type="text/x-mathjax-config">
-MathJax.Hub.Config({
-	  TeX: { equationNumbers: { autoNumber: "AMS" } }
-});
-</script>
-<!-- End MathJax -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yuxuan Tong 童雨轩</title>
+  <meta name="description" content="Yuxuan Tong (童雨轩), AI Researcher @ ByteDance Seed working on post-training/RL algorithms and systems for LLMs and long-horizon agents.">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="stylesheet" href="style.css?v=10">
+  <script>
+    (function () {
+      var saved = localStorage.getItem("quarto-color-scheme");
+      if (saved === "alternate") document.documentElement.setAttribute("data-theme", "dark");
+      else if (saved === "default") document.documentElement.setAttribute("data-theme", "light");
+    })();
+  </script>
 </head>
 <body>
-<div id="layout-content">
-<div id="toptitle">
-<h1>Shawn/Yuxuan Tong (童雨轩)</h1>
-</div>
-<table class="imgtable"><tr><td>
-<a href="http://tongyx361.github.io/index.html"><img src="assets/bio.jpg" alt="Bio. of Yuxuan TONG" width="160px" height="160px" /></a>&nbsp;</td>
-<td align="left"><p>👋 Hi!
-</p>
-<p>I am a <b>senior undergraduate</b> at<br />
-<a href="https://www.cs.tsinghua.edu.cn/csen/" target=&ldquo;blank&rdquo;><b>Department of Computer Science and Technology (DCST)</b></a>,<br />
-<a href="https://www.tsinghua.edu.cn/en/" target=&ldquo;blank&rdquo;><b>Tsinghua University (THU)</b></a>,<br />
-</p>
-<p>and a <b>core contributor</b> of <a href="https://github.com/volcengine/verl" target=&ldquo;blank&rdquo;><tt>verl</tt></a>,<br />
-a large-scale reinforcement learning library for LLMs.
-</p>
-<p>I used to
-</p>
-<ul>
-<li><p>lead the infrastructure and contribute to the algorithm of <a href="https://dapo-sia.github.io/" target=&ldquo;blank&rdquo;><b>DAPO: an Open-Source LLM Reinforcement Learning System at Scale</b></a> at Seed-Infrastructures, ByteDance, advised by Chi Zhang and <a href="https://sites.google.com/view/haibinlin/" target=&ldquo;blank&rdquo;><b>Haibin Lin</b></a>
-</p>
-</li>
-<li><p>lead the project <a href="https://github.com/eddycmu/demystify-long-cot" target=&ldquo;blank&rdquo;><b><i>Demystifying Long Chain-of-Thought Reasoning in LLMs</i></b></a> at <a href="https://www.lti.cs.cmu.edu/" target=&ldquo;blank&rdquo;><b>LTI, CMU</b></a>,
-advised by <a href="https://www.phontron.com/" target=&ldquo;blank&rdquo;><b>Prof. Graham Neubig</b></a> and <a href="https://xiangyue9607.github.io/" target=&ldquo;blank&rdquo;><b>Dr. Xiang Yue</b></a>.
-</p>
-</li>
-<li><p>lead <a href="https://github.com/hkust-nlp/dart-math" target=&ldquo;blank&rdquo;><b><i>DART-Math</i></b></a> at <a href="https://jxhe.github.io/group" target=&ldquo;blank&rdquo;><b>HKUST-NLP</b></a>,
-advised by <a href="https://jxhe.github.io" target=&ldquo;blank&rdquo;><b>Prof. Junxian He</b></a>
-</p>
-</li>
-<li><p>...
-</p>
-</li>
-</ul>
-<p>E-mail: <a href="mailto:tongyuxuan361@gmail.com" target=&ldquo;blank&rdquo;>tongyuxuan361@gmail.com</a> / <a href="mailto:tongyx21@mails.tsinghua.edu.cn" target=&ldquo;blank&rdquo;>tongyx21@mails.tsinghua.edu.cn</a><br />
-[<a href="http://tongyx361.github.io/assets/cv.pdf" target=&ldquo;blank&rdquo;>Curriculum Vitae (CV)</a>]
-[<a href="https://github.com/tongyx361" target=&ldquo;blank&rdquo;>GitHub</a>]
-[<a href="https://scholar.google.com/citations?user=6E0O8LcAAAAJ" target=&ldquo;blank&rdquo;>Google Scholar</a>]
-[<a href="https://x.com/tongyx361" target=&ldquo;blank&rdquo;>X(Twitter)</a>]
-[<a href="https://tongyx361.github.io/blogs" target=&ldquo;blank&rdquo;>Blog</a>]
-[<a href="http://tongyx361.notion.site" target=&ldquo;blank&rdquo;>Notion</a>]
-</p>
-</td></tr></table>
-<h2>Research Interests</h2>
-<p>I aim to <i>build AI systems capable of independently conducting or substantially assisting humans in 
-<b>complex reasoning in long context</b></i>.
-</p>
-<p>Specifically, I am interested in the following topics:
-</p>
-<ul>
-<li><p>Large Language Model (LLM)
-</p>
-</li>
-<li><p>AI for (Complex) Reasoning like (Advanced)
-</p>
-<ul>
-<li><p>Education (e.g. <a href="https://eurekalabs.ai" target=&ldquo;blank&rdquo;>Eureka Labs</a>)
-</p>
-</li>
-<li><p>Research (e.g. <a href="https://scicode-bench.github.io/" target=&ldquo;blank&rdquo;>SciCode-Bench</a>)
-</p>
-</li>
-<li><p>Software Engineering (e.g. <a href="https://www.swebench.com" target=&ldquo;blank&rdquo;>SWE-Bench</a>)
-</p>
-</li></ul>
-</li>
-<li><p>Reinforcement Learning for Large Language Models (e.g. <a href="https://openai.com/o1/" target=&ldquo;blank&rdquo;>OpenAI o1</a>)
-</p>
-</li>
-<li><p>Evaluation &amp; Alignment（e.g. <a href="https://www.anthropic.com/index/core-views-on-ai-safety" target=&ldquo;blank&rdquo;>Scalable Oversight</a>)
-</p>
-</li>
-<li><p>Hardware-Aware Algorithm Design (e.g. <a href="https://github.com/Dao-AILab/flash-attention" target=&ldquo;blank&rdquo;>Flash Attention</a>)
-</p>
-</li>
-</ul>
-<h2>Publications</h2>
-<p>(*) denotes co-first authors
-</p>
-<h3><a href="https://dapo-sia.github.io/" target=&ldquo;blank&rdquo;><b>DAPO: an Open-Source LLM Reinforcement Learning System at Scale</b></a></h3>
-<p>Qiying Yu*, Zheng Zhang*, <u><b>Yuxuan Tong</b></u>*\(^{\dagger}\), Guangming Sheng*\(^{\dagger}\), &hellip;, Yonghui Wu, Mingxuan Wang
-</p>
-<p>Preprint, under review (\(\dagger\) denotes infrastructure lead)
-</p>
-<p>[🏠 <a href="https://dapo-sia.github.io/" target=&ldquo;blank&rdquo;>Homepage</a>]
-[📝 <a href="https://arxiv.org/abs/2503.14476" target=&ldquo;blank&rdquo;>Paper@arXiv</a>]
-[🐱 <a href="https://github.com/volcengine/verl/tree/gm-tyx/puffin/main/recipe/dapo" target=&ldquo;blank&rdquo;>Code@GitHub</a>]
-[🤗 <a href="https://huggingface.co/collections/BytedTsinghua-SIA/dapo-67d7f1517ee33c8aed059da0" target=&ldquo;blank&rdquo;>Datasets&amp;Models@HF</a>]
-</p>
-<h3><a href="https://arxiv.org/abs/2502.03373" target=&ldquo;blank&rdquo;><b>Demystifying Long Chain-of-Thought Reasoning in LLMs</b></a></h3>
-<p>Edward Yeo*, <u><b>Yuxuan Tong</b></u>*, Xinyao Niu, <a href="https://www.phontron.com/" target=&ldquo;blank&rdquo;>Graham Neubig</a>, <a href="https://xiangyue9607.github.io/" target=&ldquo;blank&rdquo;>Xiang Yue</a>
-</p>
-<p>Accepted by <a href="https://icml.cc/virtual/2025/poster/45449" target=&ldquo;blank&rdquo;>ICML 2025</a>; Awarded as <b>Best Paper</b> by <a href="https://fm-wild-community.github.io/" target=&ldquo;blank&rdquo;>ICLR 2025 FM-Wild Workshop</a>
-</p>
-<p>[📝 <a href="https://arxiv.org/abs/2502.03373" target=&ldquo;blank&rdquo;>Paper@arXiv</a>]
-[🧠 <a href="https://icml.cc/virtual/2025/poster/45449" target=&ldquo;blank&rdquo;>Publication@ICML</a>]
-[🐱 <a href="https://github.com/eddycmu/demystify-long-cot" target=&ldquo;blank&rdquo;>Code@GitHub</a>]
-[🤗 <a href="https://huggingface.co/collections/demystify-long-cot/demysitifying-long-cot-67d39c4f5b7c664195fa07c2?additem=true" target=&ldquo;blank&rdquo;>Datasets&amp;Models@HF</a>]<br />
-[🐦 <a href="https://x.com/xiangyue96/status/1887332772198371514" target=&ldquo;blank&rdquo;>Thread@X(Twitter)</a>]
-[📑 <a href="https://github.com/eddycmu/demystify-long-cot?tab=readme-ov-file#citation" target=&ldquo;blank&rdquo;>BibTeX</a>]
-</p>
-<h3><a href="https://arxiv.org/abs/2407.13690" target=&ldquo;blank&rdquo;><b>DART-Math: Difficulty-Aware Rejection Tuning for Mathematical Problem-Solving</b></a></h3>
-<p><u><b>Yuxuan Tong</b></u>, Xiwen Zhang, Rui Wang, Ruidong Wu, <a href="https://jxhe.github.io" target=&ldquo;blank&rdquo;>Junxian He</a>
-</p>
-<p>Accepted by <b>NeurIPS 2024</b>
-</p>
-<p>[📝 <a href="https://arxiv.org/abs/2407.13690" target=&ldquo;blank&rdquo;>Paper@arXiv</a>]
-[🧠 <a href="https://nips.cc/virtual/2024/poster/92959" target=&ldquo;blank&rdquo;>Publication@NeurIPS</a>]
-[🐱 <a href="https://github.com/hkust-nlp/dart-math" target=&ldquo;blank&rdquo;>Code@GitHub</a>]
-[🤗 <a href="https://huggingface.co/collections/hkust-nlp/dart-math-665704599b35de59f8fdf6c1" target=&ldquo;blank&rdquo;>Datasets&amp;Models@HF</a>]<br />
-[🐦 <a href="https://x.com/tongyx361/status/1811413243350454455" target=&ldquo;blank&rdquo;>Thread@X(Twitter)</a>]
-[🐶 <a href="https://zhuanlan.zhihu.com/p/708371895" target=&ldquo;blank&rdquo;>中文博客@知乎</a>]
-[📊 <a href="https://paperswithcode.com/paper/dart-math-difficulty-aware-rejection-tuning#results" target=&ldquo;blank&rdquo;>Leaderboard@PapersWithCode</a>]
-[📑 <a href="https://github.com/hkust-nlp/dart-math?tab=readme-ov-file#citation" target=&ldquo;blank&rdquo;>BibTeX</a>]
-</p>
-<h3><a href="https://neurips.cc/virtual/2023/poster/72054" target=&ldquo;blank&rdquo;><b>ImageReward: Learning and Evaluating Human Preferences for Text-to-Image Generation</b></a></h3>
-<p>Jiazheng Xu*, Xiao Liu*, Yuchen Wu, <u><b>Yuxuan Tong</b></u>, Qinkai Li, Ming Ding, <a href="https://keg.cs.tsinghua.edu.cn/jietang" target=&ldquo;blank&rdquo;>Jie Tang</a>, <a href="https://keg.cs.tsinghua.edu.cn/yuxiao" target=&ldquo;blank&rdquo;>Yuxiao Dong</a>
-</p>
-<p>Accepted by <b>NeurIPS 2023</b>
-</p>
-<p>[📝 <a href="https://arxiv.org/abs/2304.05977" target=&ldquo;blank&rdquo;>Paper@arXiv</a>]
-[🧠 <a href="https://neurips.cc/virtual/2023/poster/72054" target=&ldquo;blank&rdquo;>Publication@NeurIPS</a>]
-[🐱 <a href="https://github.com/THUDM/ImageReward" target=&ldquo;blank&rdquo;>Code@GitHub</a>]
-[🖼️ <a href="https://huggingface.co/datasets/THUDM/ImageRewardDB" target=&ldquo;blank&rdquo;>Dataset@HF</a>]
-[🤖 <a href="https://huggingface.co/THUDM/ImageReward" target=&ldquo;blank&rdquo;>Model@HF</a>]<br />
-[🐦 <a href="https://x.com/thukeg/status/1646507411203829762" target=&ldquo;blank&rdquo;>Thread@X(Twitter)</a>]
-[🐶 <a href="https://zhuanlan.zhihu.com/p/639494251" target=&ldquo;blank&rdquo;>中文博客@知乎</a>]
-[📑 <a href="https://papers.nips.cc/paper_files/paper/2023/hash/33646ef0ed554145eab65f6250fab0c9-Abstract-Conference.html/paper_files/paper/19480-/bibtex" target=&ldquo;blank&rdquo;>BibTeX</a>]
-</p>
-<h2>Education</h2>
-<ul>
-<li><p>Undergraduate (2021.09 - 2025.07, Expected)
-</p>
-<ul>
-<li><p><a href="https://www.cs.tsinghua.edu.cn/csen" target=&ldquo;blank&rdquo;><b>Department of Computer Science and Technology (DCST)</b></a>, <a href="https://www.tsinghua.edu.cn/en" target=&ldquo;blank&rdquo;><b>Tsinghua University (THU)</b></a>
-</p>
-</li>
-<li><p>Bachelor's degree in progress
-</p>
-</li>
-<li><p>GPA: 3.7/4.0
-</p>
-</li>
-</ul>
+  <div class="wrap">
 
-</li>
-</ul>
-<h2>Research Experience</h2>
-<ul>
-<li><p>2025.02 - Present
-</p>
-<ul>
-<li><p>Seed-Infrastructures, ByteDance
-</p>
-</li>
-<li><p>Research intern, advised by <b>Chi Zhang</b> and <a href="https://sites.google.com/view/haibinlin/" target=&ldquo;blank&rdquo;><b>Haibin Lin</b></a>
-</p>
-</li>
-<li><p>Working on <b>large-scale reinforcement learning infrastructure</b>.
-</p>
-</li>
-</ul>
+    <!-- HEADER -->
+    <header class="site-header">
+      <nav class="site-nav">
+        <a href="/" aria-current="page">About</a>
+        <a href="/publications/">Publications</a>
+        <a href="/blogs/">Blogs &amp; Talks</a>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle color theme" title="Toggle light/dark mode">☾</button>
+      </nav>
+    </header>
 
-</li>
-</ul>
-<ul>
-<li><p>2024.07 - 2025.02
-</p>
-<ul>
-<li><p><a href="https://www.lti.cs.cmu.edu/" target=&ldquo;blank&rdquo;><b>Language Technologies Institute (LTI), Carnegie Mellon University (CMU)</b></a>
-</p>
-</li>
-<li><p>Research intern, advised by <a href="https://www.phontron.com/" target=&ldquo;blank&rdquo;><b>Prof. Graham Neubig</b></a> and <a href="https://xiangyue9607.github.io/" target=&ldquo;blank&rdquo;><b>Dr. Xiang Yue</b></a>.
-</p>
-</li>
-<li><p>Worked on <b>building and understanding models capable of complex reasoning like OpenAI o1</b>.
-</p>
-</li>
-</ul>
+    <main>
+      <!-- HERO -->
+      <section class="hero">
+        <div>
+          <h1>Yuxuan Tong 童雨轩</h1>
+          <div class="tagline">AI Researcher @ ByteDance Seed</div>
+          <p>
+            I work on post-training/RL algorithms and systems for LLMs and long-horizon agents at
+            <a class="ink" href="https://seed.bytedance.com/" target="_blank" rel="noopener">ByteDance Seed</a>, and maintain
+            <a class="ink" href="https://github.com/volcengine/verl" target="_blank" rel="noopener">verl</a> and
+            <a class="ink" href="https://github.com/verl-project/laminar" target="_blank" rel="noopener">Laminar</a>.
+          </p>
+          <p>
+            Previously, I received my B.E. in Computer Science from
+            <a class="ink" href="https://www.cs.tsinghua.edu.cn/csen/" target="_blank" rel="noopener">Tsinghua University</a>,
+            with research internships at
+            <a class="ink" href="https://www.lti.cs.cmu.edu/" target="_blank" rel="noopener">CMU LTI</a>,
+            <a class="ink" href="https://jxhe.github.io/group" target="_blank" rel="noopener">HKUST-NLP</a>, and
+            <a class="ink" href="https://keg.cs.tsinghua.edu.cn/" target="_blank" rel="noopener">THUKEG</a>.
+          </p>
+          <div class="email-line">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Email"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+            <button class="email-copy" id="email-copy" type="button" title="Click to copy email address">tongyuxuan361 [at] gmail [dot] com</button>
+          </div>
+          <div class="socials">
+            <a href="https://scholar.google.com/citations?user=6E0O8LcAAAAJ" target="_blank" rel="noopener" aria-label="Google Scholar" title="Google Scholar">
+              <svg viewBox="0 0 512 512" aria-hidden="true"><path fill="#4285f4" d="M256 411.12L0 202.667 256 0z"/><path fill="#356ac3" d="M256 411.12l256-208.453L256 0z"/><circle fill="#a0c3ff" cx="256" cy="362.667" r="149.333"/><path fill="#76a7fa" d="M121.037 298.667c23.968-50.453 75.392-85.334 134.963-85.334s110.995 34.881 134.963 85.334H121.037z"/></svg>
+            </a>
+            <a class="social-mono" href="https://github.com/tongyx361" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+            </a>
+            <a href="https://huggingface.co/tongyx361" target="_blank" rel="noopener" aria-label="Hugging Face" title="Hugging Face">
+              <svg viewBox="0 0 95 88" fill="none" aria-hidden="true"><path fill="#FFD21E" d="M47.21 76.5a34.75 34.75 0 1 0 0-69.5 34.75 34.75 0 0 0 0 69.5Z"/><path fill="#FF9D0B" d="M81.96 41.75a34.75 34.75 0 1 0-69.5 0 34.75 34.75 0 0 0 69.5 0Zm-73.5 0a38.75 38.75 0 1 1 77.5 0 38.75 38.75 0 0 1-77.5 0Z"/><path fill="#3A3B45" d="M58.5 32.3c1.28.44 1.78 3.06 3.07 2.38a5 5 0 1 0-6.76-2.07c.61 1.15 2.55-.72 3.7-.32ZM34.95 32.3c-1.28.44-1.79 3.06-3.07 2.38a5 5 0 1 1 6.76-2.07c-.61 1.15-2.56-.72-3.7-.32Z"/><path fill="#FF323D" d="M46.96 56.29c9.83 0 13-8.76 13-13.26 0-2.34-1.57-1.6-4.09-.36-2.33 1.15-5.46 2.74-8.9 2.74-7.19 0-13-6.88-13-2.38s3.16 13.26 13 13.26Z"/><path fill="#3A3B45" fill-rule="evenodd" d="M39.43 54a8.7 8.7 0 0 1 5.3-4.49c.4-.12.81.57 1.24 1.28.4.68.82 1.37 1.24 1.37.45 0 .9-.68 1.33-1.35.45-.7.89-1.38 1.32-1.25a8.61 8.61 0 0 1 5 4.17c3.73-2.94 5.1-7.74 5.1-10.7 0-2.34-1.57-1.6-4.09-.36l-.14.07c-2.31 1.15-5.39 2.67-8.77 2.67s-6.45-1.52-8.77-2.67c-2.6-1.29-4.23-2.1-4.23.29 0 3.05 1.46 8.06 5.47 10.97Z" clip-rule="evenodd"/><path fill="#FF9D0B" d="M70.71 37a3.25 3.25 0 1 0 0-6.5 3.25 3.25 0 0 0 0 6.5ZM24.21 37a3.25 3.25 0 1 0 0-6.5 3.25 3.25 0 0 0 0 6.5ZM17.52 48c-1.62 0-3.06.66-4.07 1.87a5.97 5.97 0 0 0-1.33 3.76 7.1 7.1 0 0 0-1.94-.3c-1.55 0-2.95.59-3.94 1.66a5.8 5.8 0 0 0-.8 7 5.3 5.3 0 0 0-1.79 2.82c-.24.9-.48 2.8.8 4.74a5.22 5.22 0 0 0-.37 5.02c1.02 2.32 3.57 4.14 8.52 6.1 3.07 1.22 5.89 2 5.91 2.01a44.33 44.33 0 0 0 10.93 1.6c5.86 0 10.05-1.8 12.46-5.34 3.88-5.69 3.33-10.9-1.7-15.92-2.77-2.78-4.62-6.87-5-7.77-.78-2.66-2.84-5.62-6.25-5.62a5.7 5.7 0 0 0-4.6 2.46c-1-1.26-1.98-2.25-2.86-2.82A7.4 7.4 0 0 0 17.52 48Zm0 4c.51 0 1.14.22 1.82.65 2.14 1.36 6.25 8.43 7.76 11.18.5.92 1.37 1.31 2.14 1.31 1.55 0 2.75-1.53.15-3.48-3.92-2.93-2.55-7.72-.68-8.01.08-.02.17-.02.24-.02 1.7 0 2.45 2.93 2.45 2.93s2.2 5.52 5.98 9.3c3.77 3.77 3.97 6.8 1.22 10.83-1.88 2.75-5.47 3.58-9.16 3.58-3.81 0-7.73-.9-9.92-1.46-.11-.03-13.45-3.8-11.76-7 .28-.54.75-.76 1.34-.76 2.38 0 6.7 3.54 8.57 3.54.41 0 .7-.17.83-.6.79-2.85-12.06-4.05-10.98-8.17.2-.73.71-1.02 1.44-1.02 3.14 0 10.2 5.53 11.68 5.53.11 0 .2-.03.24-.1.74-1.2.33-2.04-4.9-5.2-5.21-3.16-8.88-5.06-6.8-7.33.24-.26.58-.38 1-.38 3.17 0 10.66 6.82 10.66 6.82s2.02 2.1 3.25 2.1c.28 0 .52-.1.68-.38.86-1.46-8.06-8.22-8.56-11.01-.34-1.9.24-2.85 1.31-2.85Z"/><path fill="#FFD21E" d="M38.6 76.69c2.75-4.04 2.55-7.07-1.22-10.84-3.78-3.77-5.98-9.3-5.98-9.3s-.82-3.2-2.69-2.9c-1.87.3-3.24 5.08.68 8.01 3.91 2.93-.78 4.92-2.29 2.17-1.5-2.75-5.62-9.82-7.76-11.18-2.13-1.35-3.63-.6-3.13 2.2.5 2.79 9.43 9.55 8.56 11-.87 1.47-3.93-1.71-3.93-1.71s-9.57-8.71-11.66-6.44c-2.08 2.27 1.59 4.17 6.8 7.33 5.23 3.16 5.64 4 4.9 5.2-.75 1.2-12.28-8.53-13.36-4.4-1.08 4.11 11.77 5.3 10.98 8.15-.8 2.85-9.06-5.38-10.74-2.18-1.7 3.21 11.65 6.98 11.76 7.01 4.3 1.12 15.25 3.49 19.08-2.12Z"/><path fill="#FF9D0B" d="M77.4 48c1.62 0 3.07.66 4.07 1.87a5.97 5.97 0 0 1 1.33 3.76 7.1 7.1 0 0 1 1.95-.3c1.55 0 2.95.59 3.94 1.66a5.8 5.8 0 0 1 .8 7 5.3 5.3 0 0 1 1.78 2.82c.24.9.48 2.8-.8 4.74a5.22 5.22 0 0 1 .37 5.02c-1.02 2.32-3.57 4.14-8.51 6.1-3.08 1.22-5.9 2-5.92 2.01a44.33 44.33 0 0 1-10.93 1.6c-5.86 0-10.05-1.8-12.46-5.34-3.88-5.69-3.33-10.9 1.7-15.92 2.78-2.78 4.63-6.87 5.01-7.77.78-2.66 2.83-5.62 6.24-5.62a5.7 5.7 0 0 1 4.6 2.46c1-1.26 1.98-2.25 2.87-2.82A7.4 7.4 0 0 1 77.4 48Zm0 4c-.51 0-1.13.22-1.82.65-2.13 1.36-6.25 8.43-7.76 11.18a2.43 2.43 0 0 1-2.14 1.31c-1.54 0-2.75-1.53-.14-3.48 3.91-2.93 2.54-7.72.67-8.01a1.54 1.54 0 0 0-.24-.02c-1.7 0-2.45 2.93-2.45 2.93s-2.2 5.52-5.97 9.3c-3.78 3.77-3.98 6.8-1.22 10.83 1.87 2.75 5.47 3.58 9.15 3.58 3.82 0 7.73-.9 9.93-1.46.1-.03 13.45-3.8 11.76-7-.29-.54-.75-.76-1.34-.76-2.38 0-6.71 3.54-8.57 3.54-.42 0-.71-.17-.83-.6-.8-2.85 12.05-4.05 10.97-8.17-.19-.73-.7-1.02-1.44-1.02-3.14 0-10.2 5.53-11.68 5.53-.1 0-.19-.03-.23-.1-.74-1.2-.34-2.04 4.88-5.2 5.23-3.16 8.9-5.06 6.8-7.33-.23-.26-.57-.38-.98-.38-3.18 0-10.67 6.82-10.67 6.82s-2.02 2.1-3.24 2.1a.74.74 0 0 1-.68-.38c-.87-1.46 8.05-8.22 8.55-11.01.34-1.9-.24-2.85-1.31-2.85Z"/><path fill="#FFD21E" d="M56.33 76.69c-2.75-4.04-2.56-7.07 1.22-10.84 3.77-3.77 5.97-9.3 5.97-9.3s.82-3.2 2.7-2.9c1.86.3 3.23 5.08-.68 8.01-3.92 2.93.78 4.92 2.28 2.17 1.51-2.75 5.63-9.82 7.76-11.18 2.13-1.35 3.64-.6 3.13 2.2-.5 2.79-9.42 9.55-8.55 11 .86 1.47 3.92-1.71 3.92-1.71s9.58-8.71 11.66-6.44c2.08 2.27-1.58 4.17-6.8 7.33-5.23 3.16-5.63 4-4.9 5.2.75 1.2 12.28-8.53 13.36-4.4 1.08 4.11-11.76 5.3-10.97 8.15.8 2.85 9.05-5.38 10.74-2.18 1.69 3.21-11.65 6.98-11.76 7.01-4.31 1.12-15.26 3.49-19.08-2.12Z"/></svg>
+            </a>
+            <a href="https://www.linkedin.com/in/yuxuan-tong-460667364" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="#0a66c2" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+            </a>
+            <a class="social-mono" href="https://x.com/tongyx361" target="_blank" rel="noopener" aria-label="X" title="X">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+          </div>
+        </div>
+        <img class="hero-photo" src="/assets/bio.jpg" alt="Yuxuan Tong">
+      </section>
 
-</li>
-</ul>
-<ul>
-<li><p>2023.07 - 2024.06
-</p>
-<ul>
-<li><p><a href="https://jxhe.github.io/group" target=&ldquo;blank&rdquo;><b>NLP Group, Hong Kong University of Science and Technology (HKUST-NLP)</b></a>
-</p>
-</li>
-<li><p>Research intern, advised by <a href="https://jxhe.github.io/" target=&ldquo;blank&rdquo;><b>Prof. Junxian He</b></a>.
-</p>
-</li>
-<li><p>Worked on <b>synthetic data for mathematical reasoning</b> since 2023.12,
-</p>
-</li>
-<li><p>before which I worked on
-</p>
-<ul>
-<li><p><b>process supervision</b>, <b>reward modeling</b>, and <b>constrained decoding</b> for <b>mathematical reasoning</b>,
-</p>
-</li>
-<li><p><b>model merging</b>.
-</p>
-</li>
-</ul>
+      <!-- SELECTED PUBLICATIONS -->
+      <section class="sec">
+        <div class="sec-head">
+          <h2>Selected Publications</h2>
+          <a class="more" href="/publications/">See all →</a>
+        </div>
+        <div class="work-list">
+          <div class="work-row">
+            <div>
+              <div class="work-title"><a href="https://icml.cc/virtual/2026/poster/62303" target="_blank" rel="noopener">Optimal Token Baseline (OTB)</a></div>
+              <div class="work-desc">Variance reduction for long-horizon LLM reinforcement learning</div>
+            </div>
+            <div class="work-venue">ICML 2026</div>
+          </div>
 
-</li>
-</ul>
+          <div class="work-row">
+            <div>
+              <div class="work-title"><a href="https://icml.cc/virtual/2026/poster/62782" target="_blank" rel="noopener">Trust Region Masking (TRM)</a></div>
+              <div class="work-desc">Sequence-level trust regions under rollout-training mismatch</div>
+            </div>
+            <div class="work-venue">ICML 2026</div>
+          </div>
 
-</li>
-</ul>
-<ul>
-<li><p>2022.11 - 2023.06
-</p>
-<ul>
-<li><p><a href="https://keg.cs.tsinghua.edu.cn/" target=&ldquo;blank&rdquo;><b>Knowledge Engineer Group, Tsinghua University (THUKEG)</b></a>
-</p>
-</li>
-<li><p>Research intern, advised by advised by <a href="http://keg.cs.tsinghua.edu.cn/jietang/" target=&ldquo;blank&rdquo;><b>Prof. Jie Tang</b></a> and <a href="https://keg.cs.tsinghua.edu.cn/yuxiao/" target=&ldquo;blank&rdquo;><b>Prof. Yuxiao Dong</b></a>.
-</p>
-</li>
-<li><p>Worked on <b>reward modeling</b> and <b>RLHF</b> for <b>text-to-image generation</b>.
-</p>
-</li>
-</ul>
+          <div class="work-row">
+            <div>
+              <div class="work-title"><a href="https://doi.org/10.1145/3767295.3803580" target="_blank" rel="noopener">Laminar</a></div>
+              <div class="work-desc">Scalable asynchronous RL post-training framework</div>
+            </div>
+            <div class="work-venue">EuroSys 2026</div>
+          </div>
 
-</li>
-</ul>
-<h2>Projects</h2>
-<ul>
-<li><p>Maintainer and core contributor of the LLM RL library <a href="https://github.com/volcengine/verl" target=&ldquo;blank&rdquo;><tt>verl</tt></a> (2025.02 - Present)
-</p>
-</li>
-</ul>
-<h2>Awards</h2>
-<ul>
-<li><p>Tsinghua University <i>Research Scholarship</i> (2023, 2024)
-</p>
-</li>
-<li><p>Tsinghua University <i>Comprehensive Merit Scholarship</i> <b>(top 5% undergraduates)</b> (2022)
-</p>
-</li>
-</ul>
-<h2>Academic Services</h2>
-<ul>
-<li><p>Conference Review: <a href="https://openreview.net/group?id=NeurIPS.cc/2024/Conference" target=&ldquo;blank&rdquo;>NeurIPS 2024</a>,
-<a href="https://openreview.net/group?id=ICLR.cc/2025/Conference" target=&ldquo;blank&rdquo;>ICLR 2025</a>,
-<a href="https://openreview.net/group?id=ICML.cc/2025/Conference" target=&ldquo;blank&rdquo;>ICML 2025</a>,
-<a href="https://openreview.net/group?id=NeurIPS.cc/2025/Conference" target=&ldquo;blank&rdquo;>NeurIPS 2025</a>
-</p>
-</li>
-</ul>
-<h2>Skills</h2>
-<ul>
-<li><p><b>Programming Languages</b>: Python, C/C++, TypeScript/JavaScript, SpinalHDL, System Verilog, etc.
-</p>
-</li>
-<li><p><b>ML Libraries</b>: PyTorch, DeepSpeed, HuggingFace, vLLM/SGLang, etc.
-</p>
-</li>
-<li><p><b>Tools</b>: Git, Shell, SLURM, Linux Utilities, LaTeX, etc.
-</p>
-</li>
-</ul>
-<h2>Misc.</h2>
-<ul>
-<li><p>I am from <a href="https://en.wikipedia.org/wiki/Shengzhou" target=&ldquo;blank&rdquo;><i>Shengzhou (嵊州)</i></a>, <i>Shaoxing</i>, <i>Zhejiang</i> in <i>China</i>, which is the birthplace of <a href="https://en.wikipedia.org/wiki/Yue_opera" target=&ldquo;blank&rdquo;><i>Yue Opera (越剧)</i></a> and also famous for delicious food like <a href="https://en.wikipedia.org/wiki/Xiaolongbao" target=&ldquo;blank&rdquo;><i>Xiaolongbao (小笼包)</i></a>.
-</p>
-</li>
-<li><p>I spent six years (2009-2015) of my childhood at <a href="https://zh.wikipedia.org/zh-hans/%E8%80%80%E5%8D%8E%E5%B0%8F%E5%AD%A6" target=&ldquo;blank&rdquo;><i>Yaohua Primary School (耀华小学)</i></a> in <i>Tianjin</i>, which is quite happy time.
-</p>
-</li>
-<li><p>Before entering Tsinghua University, I studied at <a href="https://baike.baidu.com/item/%E5%B5%8A%E5%B7%9E%E4%B8%AD%E5%AD%A6/7912490" target=&ldquo;blank&rdquo;><i>Shengzhou High School (嵊州中学)</i></a>, which is located in a small town but full of excellent teachers and classmates.
-</p>
-</li>
-</ul>
-<div style="display: flex; justify-content: space-between; align-items: center; height: 300px;">
-    <div style="width: 64%; height: 100%; display: flex; align-items: center;">
-        <script type="text/javascript" id="clustrmaps" src="//clustrmaps.com/map_v2.js?d=4UU8UQs_o51H9-EmcQCtqm2Qh0uaOoE0GDXGqLuiodg&cl=ffffff&w=a"></script>
-    </div>
-    <div style="width: 34%; height: 100%; display: flex; align-items: center;">
-        <script type="text/javascript" id="clstr_globe" src="//clustrmaps.com/globe.js?d=4UU8UQs_o51H9-EmcQCtqm2Qh0uaOoE0GDXGqLuiodg"></script>
-    </div>
-</div>
-<div id="footer">
-<div id="footer-text">
-Page generated 2025-06-06 22:48:32 CST, by <a href="https://github.com/wsshin/jemdoc_mathjax" target="blank">jemdoc+MathJax</a>.
-(<a href="index.jemdoc">source</a>)
-</div>
-</div>
-</div>
+          <div class="work-row">
+            <div>
+              <div class="work-title"><a href="https://dapo-sia.github.io/" target="_blank" rel="noopener">DAPO</a></div>
+              <div class="work-desc">Open-source LLM reinforcement learning system at scale</div>
+            </div>
+            <div class="work-venue">NeurIPS 2025</div>
+          </div>
+
+          <div class="work-row">
+            <div>
+              <div class="work-title"><a href="https://icml.cc/virtual/2025/poster/45449" target="_blank" rel="noopener">Demystifying Long CoT</a></div>
+              <div class="work-desc">Emergence and scaling of long chain-of-thought reasoning</div>
+            </div>
+            <div class="work-venue">
+              ICML 2025
+              <span class="work-award">(Best Paper @ <a class="ink" href="https://fm-wild-community.github.io/" target="_blank" rel="noopener">FM-Wild Workshop</a>)</span>
+            </div>
+          </div>
+
+          <div class="work-row">
+            <div>
+              <div class="work-title"><a href="https://hkust-nlp.github.io/dart-math/" target="_blank" rel="noopener">DART-Math</a></div>
+              <div class="work-desc">Difficulty-aware rejection tuning for mathematical reasoning</div>
+            </div>
+            <div class="work-venue">NeurIPS 2024</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTS -->
+      <section class="sec">
+        <div class="sec-head">
+          <h2>Projects</h2>
+        </div>
+        <div class="kv-list">
+          <div class="kv-row">
+            <div class="kv-key"><a href="https://github.com/volcengine/verl" target="_blank" rel="noopener">verl</a></div>
+            <div class="kv-sub">Maintainer, open-source RL library for LLMs</div>
+          </div>
+
+          <div class="kv-row">
+            <div class="kv-key"><a href="https://github.com/verl-project/laminar" target="_blank" rel="noopener">Laminar</a></div>
+            <div class="kv-sub">Maintainer, scalable and frontier-focused RL post-training framework</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- EXPERIENCE -->
+      <section class="sec">
+        <div class="sec-head">
+          <h2>Experience</h2>
+        </div>
+        <div class="exp-list">
+          <div class="exp-row exp-row--multi">
+            <div class="exp-logo"><img src="/assets/logos/bytedance.svg" alt="ByteDance Seed"></div>
+            <div class="exp-body">
+              <div class="kv-val">ByteDance Seed</div>
+              <div class="exp-roles">
+                <div class="exp-role">
+                  <div class="kv-sub">AI Researcher</div>
+                  <div class="exp-date">2025.07 – Now</div>
+                </div>
+                <div class="exp-role">
+                  <div class="kv-sub">Research Intern, advised by <a class="ink" href="https://sites.google.com/view/haibinlin/" target="_blank" rel="noopener">Haibin Lin</a> and Chi Zhang</div>
+                  <div class="exp-date">2025.02 – 2025.06</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="exp-row">
+            <div class="exp-logo"><img src="/assets/logos/cmu.svg" alt="Carnegie Mellon University"></div>
+            <div class="exp-body">
+              <div class="kv-val">Language Technologies Institute, Carnegie Mellon University</div>
+              <div class="kv-sub">Research Intern, advised by <a class="ink" href="https://www.phontron.com/" target="_blank" rel="noopener">Prof. Graham Neubig</a> and <a class="ink" href="https://xiangyue9607.github.io/" target="_blank" rel="noopener">Dr. Xiang Yue</a></div>
+            </div>
+            <div class="exp-date">2024.07 – 2025.02</div>
+          </div>
+
+          <div class="exp-row">
+            <div class="exp-logo"><img src="/assets/logos/hkust.svg" alt="Hong Kong University of Science and Technology"></div>
+            <div class="exp-body">
+              <div class="kv-val">NLP Group, Hong Kong University of Science and Technology (HKUST-NLP)</div>
+              <div class="kv-sub">Research Intern, advised by <a class="ink" href="https://jxhe.github.io/" target="_blank" rel="noopener">Prof. Junxian He</a></div>
+            </div>
+            <div class="exp-date">2023.07 – 2024.06</div>
+          </div>
+
+          <div class="exp-row">
+            <div class="exp-logo"><img src="/assets/logos/tsinghua.svg" alt="Tsinghua University"></div>
+            <div class="exp-body">
+              <div class="kv-val">Knowledge Engineering Group, Tsinghua University (THUKEG)</div>
+              <div class="kv-sub">Research Intern, advised by <a class="ink" href="https://keg.cs.tsinghua.edu.cn/jietang" target="_blank" rel="noopener">Prof. Jie Tang</a> and <a class="ink" href="https://keg.cs.tsinghua.edu.cn/yuxiao" target="_blank" rel="noopener">Prof. Yuxiao Dong</a></div>
+            </div>
+            <div class="exp-date">2022.11 – 2023.06</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- EDUCATION -->
+      <section class="sec">
+        <div class="sec-head">
+          <h2>Education</h2>
+        </div>
+        <div class="exp-list">
+          <div class="exp-row">
+            <div class="exp-logo"><img src="/assets/logos/tsinghua.svg" alt="Tsinghua University"></div>
+            <div class="exp-body">
+              <div class="kv-val">Department of Computer Science and Technology, Tsinghua University</div>
+              <div class="kv-sub">B.E. in Computer Science</div>
+            </div>
+            <div class="exp-date">2021.09 – 2025.07</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- MISC -->
+      <section class="sec">
+        <div class="sec-head">
+          <h2>Misc.</h2>
+        </div>
+        <p class="misc-text">
+          I am from <a class="ink" href="https://en.wikipedia.org/wiki/Shengzhou" target="_blank" rel="noopener">Shengzhou (嵊州)</a>, Zhejiang, the birthplace of Yue Opera (越剧) and famous for Xiaolongbao (小笼包). I spent six years of my childhood at <a class="ink" href="https://zh.wikipedia.org/zh-hans/%E8%80%80%E5%8D%8E%E5%B0%8F%E5%AD%A6" target="_blank" rel="noopener">Yaohua Primary School (耀华小学)</a> in Tianjin and attended <a class="ink" href="https://baike.baidu.com/item/%E5%B5%8A%E5%B7%9E%E4%B8%AD%E5%AD%A6/7912490" target="_blank" rel="noopener">Shengzhou High School (嵊州中学)</a> before entering Tsinghua University.
+        </p>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <span>&copy; 2026 Yuxuan Tong</span>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var btn = document.getElementById("theme-toggle");
+      function isDark() {
+        var attr = document.documentElement.getAttribute("data-theme");
+        if (attr) return attr === "dark";
+        return window.matchMedia("(prefers-color-scheme: dark)").matches;
+      }
+      function syncIcon() {
+        btn.textContent = isDark() ? "☀" : "☾";
+      }
+      syncIcon();
+      btn.addEventListener("click", function () {
+        var nextDark = !isDark();
+        document.documentElement.setAttribute("data-theme", nextDark ? "dark" : "light");
+        localStorage.setItem("quarto-color-scheme", nextDark ? "alternate" : "default");
+        syncIcon();
+      });
+
+      var emailBtn = document.getElementById("email-copy");
+      if (emailBtn) {
+        var label = emailBtn.textContent;
+        emailBtn.addEventListener("click", function () {
+          var addr = ["tongyuxuan361", "gmail", "com"];
+          navigator.clipboard.writeText(addr[0] + String.fromCharCode(64) + addr[1] + String.fromCharCode(46) + addr[2]);
+          emailBtn.textContent = label + " (copied)";
+          emailBtn.classList.add("copied");
+          setTimeout(function () {
+            emailBtn.textContent = label;
+            emailBtn.classList.remove("copied");
+          }, 1600);
+        });
+      }
+    })();
+  </script>
 </body>
 </html>

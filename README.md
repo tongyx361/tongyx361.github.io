@@ -1,11 +1,13 @@
 # tongyx361.github.io
 
-Shawn/Yuxuan Tong's Homepage
+Personal homepage and publications of Yuxuan Tong (童雨轩) — pure static HTML + Vanilla CSS (zero framework dependencies).
 
-[jemdoc syntax cheatsheet](https://github.com/wsshin/jemdoc_mathjax/blob/master/www/cheatsheet.jemdoc)
+- `index.html` — Homepage (`About`, `Selected Publications`, `Projects`, `Experience`, `Education`, `Misc.`)
+- `publications/index.html` — Full publication list with links and BibTeX
+- `style.css` — Shared light/dark stylesheet (syncs `quarto-color-scheme` with `/blogs/`)
 
-Genration:
+## Local Preview
 
 ```bash
-python jemdoc -c mysite.conf index.jemdoc
+python3 -m http.server 8000
 ```
